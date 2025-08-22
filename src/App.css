@@ -1,0 +1,79 @@
+.Header-msg{
+
+  text-align: center;   /* centers the text horizontally */
+  margin: 40px 0;       /* adds spacing top & bottom */
+  font-size: 24px;      /* optional: make it bigger */
+  font-weight: bold; 
+
+}
+
+.Header-text {
+  text-align: center;   /* centers the text horizontally */
+  margin: 40px 0;       /* adds spacing top & bottom */
+  font-size: 24px;      /* optional: make it bigger */
+  font-weight: bold;    /* optional: bold text */
+}
+
+/* Pagination container */
+.pagination-container {
+  display: flex;
+  justify-content: center;   /* centers the whole row */
+  align-items: center;
+  gap: 20px;                 /* spacing between items */
+  margin-top: 20px;
+}
+.Previous.Button{
+  background-color: blue;
+  color: azure;
+}
+.Next.Button{
+  background-color: blue;
+  color: azure;
+}
+
+/* Simple table wrapper */
+.table {
+  margin: 20px auto;
+  width: 90%;
+  background-color: #5be44b;
+  border: 1px solid #120202bd;   /* light border */
+  border-radius: 8px;       /* rounded corners */
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* Table header */
+.table .rdt_TableHeadRow {
+  background-color: hwb(138 89% 7%);  /* green header */
+  color: rgb(22, 21, 21);
+  font-weight: bold;
+}
+
+/* Header cells */
+.table .rdt_TableCol {
+  padding: 10px;
+}
+
+/* Rows */
+.table .rdt_TableRow {
+  border-bottom: 1px solid #eee;
+}
+
+.table .rdt_TableRow:hover {
+  background-color: #f9f9f9;  /* light grey on hover */
+}
+
+/* Table cells */
+.table .rdt_TableCell {
+  padding: 10px;
+}
+
+/* Pagination area */
+.table .rdt_Pagination {
+  padding: 10px;
+  font-size: 13px;
+  background-color: #fafafa;
+}
+
+
+
