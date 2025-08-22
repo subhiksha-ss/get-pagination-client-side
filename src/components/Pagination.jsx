@@ -1,4 +1,7 @@
+
 export default function Pagination({ currentPage, totalPages, prevClick, nextClick }) {
+
+  
   return (
     <>
       <div className="pagination-container">
@@ -7,6 +10,7 @@ export default function Pagination({ currentPage, totalPages, prevClick, nextCli
         className="Previous Button" 
         onClick={prevClick}
          disabled={currentPage === 1}>
+          
           Prev
         </button>
 
@@ -20,6 +24,7 @@ export default function Pagination({ currentPage, totalPages, prevClick, nextCli
          disabled={currentPage === totalPages}>
           Next
         </button>
+       
         
       </div>
     </>

@@ -10,22 +10,28 @@ function FetchData() {
   const [totalRecords, setTotalRecords] = useState(0);
   const [currentPage, setCurrentPage] = useState(1);
 
-  const limit = 10;
+  const limit = 5;
   
 
   useEffect(() => {
-    const fetchData = async () => {
-      try {
+    const fetchData = async () => 
+      {
+
+      try 
+      {
         const response = await axios.get(`http://localhost:5000/products?page=${currentPage}&limit=${limit}`);
         setData(response.data.products);
         setTotalPages(response.data.totalPages);
         setTotalRecords(response.data.totalProducts);
-      } catch (error) {
+      } 
+      catch (error)
+       {
         console.log(error);
       }
     };
 
     fetchData();
+
   }, [currentPage, limit]);
 
   console.log(data);
@@ -34,24 +40,32 @@ function FetchData() {
   const columns = [
     {
       name: "name",
-      selector: (row) => row.name,
+      selector: (dataName) => dataName.name,
     },
     {
       name: "price",
-      selector: (row) => row.price,
+      selector: (dataName) => dataName.price,
     },
   ];
 
-  function prevClick() {
+
+  function prevClick() 
+  {
+     
     console.log("Previous");
-    if (currentPage > 1) {
+    if (currentPage > 1) 
+      {
       setCurrentPage(currentPage - 1);
     }
+
   }
 
-  function nextClick() {
+  function nextClick()
+   {
+
     console.log("Next");
-    if (currentPage < totalPages) {
+    if (currentPage < totalPages) 
+      {
       setCurrentPage(currentPage + 1);
     }
   }
@@ -59,9 +73,9 @@ function FetchData() {
 
   return (
     <>
-      <h1 className="Header-data">User Details list fetch from Database</h1>
-      <h2>Total Page {totalPages}</h2>
-      <h3>Total Record {totalRecords}</h3>
+      <h1 className="Header-1">User Details list fetch from Database</h1>
+      <h2 className=" header-2">Total Page {totalPages}</h2>
+      <h3 className="header-3">Total Record {totalRecords}</h3>
       <DataTable className="table" columns={columns} data={data} />
 
       <Pagination

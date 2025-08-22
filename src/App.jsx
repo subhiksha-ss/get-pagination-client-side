@@ -1,20 +1,16 @@
 import './App.css'
-import Pagination from './components/Pagination.jsx'
-import FetchData from './components/Data.jsx'
+import FetchData from './components/Data';
+import Pagination from './components/Pagination';   
 
-function App() {
- 
 
+
+export default function App() {
   return (
-    <>
-      <div>
-        <h2 className="Header-msg">Welcome you</h2>
+    <div>
       
-        <FetchData />
-      </div>
-    </>
-  )
+      <FetchData/>
+    </div>
+  );
 }
 
-export default App
 
